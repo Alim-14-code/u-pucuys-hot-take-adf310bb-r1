@@ -1,0 +1,1 @@
+Build me a make.fun entry for the Hot Take competition: one controversial but true sentence about AI coding agents, 1 to 199 characters, no hedging, specific and memorable, and write a small Python program that outputs exactly that one line to /output/entry.txt.
